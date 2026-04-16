@@ -1,0 +1,41 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android Studio local files
+.idea/
+*.iml
+
+# Generated app packages
+*.apk
+*.aab
+*.ap_
+
+# Local signing / private config
+*.jks
+*.keystore
+google-services.json
+app/google-services.json
+
+# Node / Firebase Functions
+node_modules/
+functions/node_modules/
+.firebaserc
+firebase-debug.log
+firebase-debug.*.log
+*.local
+
+# Local Codex/project helper files
+.agents/
+skills-lock.json
+/package.json
+/package-lock.json
+
+# OS junk
+.DS_Store
+Thumbs.db
